@@ -1,0 +1,8 @@
+--korvan nameni
+--10/29
+--digibot with direction printed
+library ieee;
+use ieee.std_logic_1164.all;
+
+
+entity controller
